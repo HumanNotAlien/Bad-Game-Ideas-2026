@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://dwbwypmmobuhd"]
+
+[node name="Title" type="Node2D" unique_id=379610055]
+
+[node name="Control" type="Control" parent="." unique_id=1308424769]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0

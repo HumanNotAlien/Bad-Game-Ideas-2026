@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://cqvs0g3folacy"]
+
+[ext_resource type="Script" uid="uid://c6axvyjw0q03g" path="res://topdown_player.gd" id="1_78s5u"]
+
+[node name="Topdown Player" type="CharacterBody2D" unique_id=1391698947]
+script = ExtResource("1_78s5u")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1770791455]
